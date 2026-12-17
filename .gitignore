@@ -1,0 +1,11 @@
+node_modules/
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+*.iml
+.idea/
+# Keep these private. Add them as GitHub secrets instead.
+google-services.json
+*.keystore
+*.jks

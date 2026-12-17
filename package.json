@@ -1,0 +1,12 @@
+{
+  "name": "cammarketonline-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CamMarketOnline Android app: the website in a native shell with an app icon count",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^9.2.0",
+    "@capawesome/capacitor-badge": "^9.0.0"
+  }
+}

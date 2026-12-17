@@ -1,0 +1,13 @@
+{
+  "appId": "com.cammarketonline.app",
+  "appName": "CamMarketOnline",
+  "webDir": "www",
+  "server": {
+    "url": "https://cammarketonline.com",
+    "cleartext": false,
+    "allowNavigation": ["cammarketonline.com"]
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
